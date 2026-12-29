@@ -1,0 +1,44 @@
+{
+  "abtest": "1.0.0",
+  "normal": {
+    "cdf_err": 1.3877787807814457e-17,
+    "sf_err": 6.938893903907228e-18,
+    "ppf_err": 1.5801409070093086e-09,
+    "ok": true
+  },
+  "ztest": {
+    "z": 2.501955416802671,
+    "p_value": 0.012350947711191435,
+    "checks": {
+      "abs_lift": true,
+      "rel_lift": true,
+      "p_matches_scipy": true,
+      "significant": true
+    },
+    "passed": 4,
+    "cases": 4,
+    "ok": true
+  },
+  "decision": {
+    "experiments": 6,
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "tn": 3,
+    "precision": 1.0,
+    "recall": 1.0,
+    "ok": true
+  },
+  "trap": {
+    "cases": 5,
+    "passed": 5,
+    "ok": true,
+    "detail": {
+      "zero_visitor_dropped": true,
+      "conversions_bounded": true,
+      "identical_not_sig": true,
+      "empty_control_errors": true,
+      "zero_rate_safe": true
+    }
+  }
+}

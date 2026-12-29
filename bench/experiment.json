@@ -1,0 +1,19 @@
+{
+  "control": {
+    "name": "control",
+    "visitors": 12000,
+    "conversions": 1200
+  },
+  "variants": [
+    {
+      "name": "blue-button",
+      "visitors": 12000,
+      "conversions": 1320
+    },
+    {
+      "name": "green-button",
+      "visitors": 12000,
+      "conversions": 1230
+    }
+  ]
+}
